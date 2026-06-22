@@ -14,3 +14,4 @@ backend/server.*.log
 frontend/server.*.log
 frontend/dist
 snake.html
+*.zip
