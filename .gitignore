@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.env.local
+*.log
+coverage
+mysql_data
+minio_data
+backend/node_modules
+frontend/node_modules
+backend/server.*.log
+frontend/server.*.log
+frontend/dist
+snake.html

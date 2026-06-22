@@ -1,0 +1,34 @@
+{
+  "name": "mind-care-web",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --port 3000",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@tinymce/tinymce-vue": "^6.1.0",
+    "@vee-validate/zod": "^4.15.0",
+    "axios": "^1.8.1",
+    "echarts": "^5.6.0",
+    "element-plus": "^2.9.5",
+    "mind-care-platform": "file:..",
+    "pinia": "^3.0.1",
+    "socket.io-client": "^4.8.1",
+    "tinymce": "^7.6.1",
+    "vee-validate": "^4.15.0",
+    "video.js": "^8.21.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "eslint": "^9.21.0",
+    "eslint-plugin-vue": "^9.32.0",
+    "vite": "^6.2.0"
+  }
+}

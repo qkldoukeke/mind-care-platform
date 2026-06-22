@@ -1,0 +1,153 @@
+:root {
+  --brand: #246bfe;
+  --brand-soft: #e8f0ff;
+  --ink: #172033;
+  --muted: #697386;
+  --line: #e7eaf0;
+  --warm: #fff5eb;
+  --ok: #15a46b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f6f8fb;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+}
+
+.page {
+  display: grid;
+  gap: 18px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.metric {
+  min-height: 112px;
+  display: grid;
+  align-content: center;
+  gap: 6px;
+}
+
+.metric strong {
+  font-size: 30px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.cover {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--brand-soft);
+}
+
+.section-title {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 60px;
+  padding: 0 18px;
+  font-weight: 700;
+  color: #fff;
+  background: #1746a2;
+}
+
+.logo-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #fff;
+  color: #1746a2;
+}
+
+.hero-band {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(21, 87, 201, 0.92), rgba(33, 133, 124, 0.84)),
+    url("https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  border-radius: 8px;
+  padding: 28px;
+  min-height: 180px;
+  display: grid;
+  align-content: end;
+}
+
+.hero-band h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+.chat-log {
+  height: 420px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  background: #fbfcff;
+}
+
+.message {
+  max-width: 72%;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #eef4ff;
+}
+
+.message.mine {
+  margin-left: auto;
+  background: #e9f8f1;
+}
+
+@media (max-width: 760px) {
+  .hero-band {
+    min-height: 160px;
+    padding: 20px;
+  }
+
+  .hero-band h1 {
+    font-size: 24px;
+  }
+}

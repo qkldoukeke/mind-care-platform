@@ -1,0 +1,14 @@
+{
+  "name": "mind-care-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "在线心理咨询服务平台前后端分离项目",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
